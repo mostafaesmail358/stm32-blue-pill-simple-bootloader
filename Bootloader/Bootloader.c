@@ -58,8 +58,6 @@ int main(void) {
      */
     unsigned long current_flash_address = FLASH_APP_START;
 
-    Flash_ErasePage(current_flash_address);
-
     while (1) {
         if (UART1_ReadChar() != SOF_BYTE) {
             UART1_WriteChar('M'); 
